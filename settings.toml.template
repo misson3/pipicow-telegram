@@ -1,0 +1,17 @@
+#
+# settings.toml.template
+# これはテンプレートです。
+#
+
+
+#
+# WiFi Details
+#
+WIFI_SSID = "ここにアクセスポイント名"
+WIFI_PASSWORD = "アクセスポイントへの接続パスワード"
+
+#
+# Telegram
+#
+botToken = "ここにBotFatherに教えてもらったbot token"
+chatID = "APIをたたいてしらべたchat id。マイナスサインから始まります"
